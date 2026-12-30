@@ -3,17 +3,10 @@ name: Auto Update Stock Dashboard
 on:
   schedule:
     # 11 AM ET  →  15:00 UTC (summer EDT), 16:00 UTC (winter EST)
-    - cron: "7 15 * * 1-5"
-    - cron: "7 16 * * 1-5"
-    # 2 PM ET  →  18:00 UTC (EDT), 19:00 UTC (EST)
-    - cron: "9 18 * * 1-5"
-    - cron: "9 19 * * 1-5"
-    # 3 PM ET  →  19:00 UTC (EDT), 20:00 UTC (EST)
-    - cron: "11 19 * * 1-5"
-    - cron: "11 20 * * 1-5"
+       - cron: "0 16 * * 1-5"
+   
     # 4 PM ET  →  20:00 UTC (EDT), 21:00 UTC (EST)
-    - cron: "13 20 * * 1-5"
-    - cron: "13 21 * * 1-5"
+       - cron: "0 21 * * 1-5"
   workflow_dispatch:
 
 permissions:
